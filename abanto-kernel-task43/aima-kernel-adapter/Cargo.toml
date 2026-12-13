@@ -1,0 +1,6 @@
+[package]
+name = "aima-kernel-adapter"
+version = "1.0.0-rc1-kernel-adapter"
+edition = "2021"
+
+[dependencies]

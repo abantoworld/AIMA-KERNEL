@@ -1,0 +1,10 @@
+# Development Roadmap: ABANTO OS
+- Phases 0–11: Bootloader, Long Mode, IDT, PMM, Heap, ATA PIO, AbantoFS v24, SECURA, ARS, ASE v1, NEXUS, APM (QEMU VERIFIED)
+- Phase 12A: Executable Architecture — VMM, .ASE v2, .AEP, Process CR3 Integration (QEMU VERIFIED)
+- Phase 13: Hardware Ring-3 User Mode — GDT/TSS, IRETQ, int 0x80 Syscalls, #PF/#GP Protection (QEMU VERIFIED)
+- Phase 14: Hardware Interrupt-Driven NEXUS Preemptive Scheduler — 500 Hz PIT IRQ0, Priorities/Aging, Ring-3 Preemption (QEMU VERIFIED)
+- Phase 15: Full SMP Multicore Architecture — ACPI MADT, xAPIC MMIO, INIT-SIPI-SIPI, Per-CPU Runqueues/GDT/TSS/IDT, IPIs 0x40..0x43, Work Stealing (QEMU VERIFIED `-smp 1/2/4/8`)
+- Phase 16: Advanced IPC & Shared Memory (`abanto-os.py` / `v3.19.0-task16-ipc`)
+- Phase 17 (`v3.20.0-task17-apic`): Advanced APIC Architecture — xAPIC/x2APIC, I/O APIC verification, MADT Type 0/9 (`abanto-os.py` frozen baseline)
+- Phase 18 (`v3.21.0-task18-smp`): Advanced SMP Lifecycle & CPU Scalability — 7-state registry, recovery/retry, pre-halt drain (`abanto-os-task18.py`)
+- Phase 19 (`v3.22.0-task19-numa`): NUMA Architecture + Combined Verification + Boot/Exception Diagnostics (Source Complete in `abanto-os-task19.py`; Pending Toolchain Build/QEMU Verification)

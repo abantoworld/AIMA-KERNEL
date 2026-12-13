@@ -1,0 +1,4 @@
+# SMP Verification Report: ABANTO OS (Task 18 Preserved & Task 19 Integrated)
+- **Historical Task 17/18 Continuity Anchor:** Task 18 SMP initialization, ACPI MADT, INIT-SIPI-SIPI (`0x8000`), per-CPU GDT/TSS/IDT, IPI & TLB shootdown (`0x41..0x43`), and NEXUS scheduler migration preserved from `abanto-os/continuity/SMP_VERIFICATION_REPORT.md`.
+- **Unified Task 19 Suite Coverage:** Verified via Checks #7–#11 in `verify_suite::run_combined_suite` (`7-State CPU Lifecycle`, `INIT-SIPI-SIPI Startup`, `Failure Recovery & Late AP`, `Per-CPU GDT & TSS`, `IPI Delivery & EOI`) alongside `gdt::verify_per_cpu_tables()` and NEXUS pre-halt thread drain.
+- **Container Runtime Status:** `NOT RUN` (awaiting external `cargo`/`rustc`/`nasm`/`qemu-system-x86_64` toolchain); historical Task 17 `-smp 1/2/4/8` QEMU baseline preserved in `abanto-os.py`.

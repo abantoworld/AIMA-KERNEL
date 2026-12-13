@@ -1,0 +1,11 @@
+# TASK 10, 14, 15, 18 & 19 — NEXUS SMP+NUMA PREEMPTIVE SCHEDULER REPORT
+- **Task 10 / 14 / 15 / 17 Foundation (`abanto-os.py`):**
+  - ACPI `RSDP`/`RSDT`/`XSDT`/`MADT` CPU discovery (`LAPIC=0xFEE00000`, `IOAPIC=0xFEC00000`), PIT Ch2 500 Hz Local APIC calibration, and `INIT-SIPI-SIPI` secondary AP startup (`0x8000` trampoline, `FailedAPs=0`).
+  - Per-CPU `GDT`/`TSS`/`IDT`/stacks (`MAX_CPUS = 8`), per-CPU NEXUS `RunQueue` arrays guarded by `sync::IrqSpinLock`, 500 Hz per-core LAPIC timer preemption (`0x40`), `IPI_VECTOR_RESCHED` (`0x41`), `IPI_VECTOR_TLB` (`0x42`), `IPI_VECTOR_HALT` (`0x43`), cross-core migration & work stealing, concurrent Ring-3 (`CPL=3` + isolated `CR3`) execution/preemption, and static `.bss` kernel stack pool (`0` PMM/heap leaks).
+- **Task 18 Extensions (`v3.21.0-task18-smp`, `abanto-os-task18.py`):**
+  - 7-state CPU lifecycle (`Discovered`, `Booting`, `OnlineIdle`, `OnlineRunning`, `Stopping`, `Offline`, `Failed`) backed by `smp::CpuDescriptor` registry (`MAX_CPUS = 8`).
+  - `u64` thread CPU affinity masks (`affinity_mask`) and `u64` execution history (`cpu_mask`), enforced in `try_steal_into_locked` and `migrate_thread`.
+  - Safe scheduler detachment (`CPU_SCHED_DETACHED`) and queued/blocked thread migration off `Stopping` CPUs before `IPI_VECTOR_HALT`, with strict BSP (`cpu_idx == 0`) shutdown protection.
+- **Task 19 Extensions (`v3.22.0-task19-numa`, `abanto-os-task19.py`):**
+  - `ThreadControlBlock.preferred_node`, `bind_thread_to_numa_node()`, SLIT-distance-ordered `try_steal_into_locked` and `pick_drain_target_cpu`, and Task 19 NUMA scheduler assertions in `verify_smp_multicore()`.
+- **Verification Status:** Source implemented; Task 19 runtime execution in QEMU awaits external `cargo`/`rustc`/`nasm`/`qemu-system-x86_64` toolchain.

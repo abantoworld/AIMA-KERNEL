@@ -1,0 +1,26 @@
+[workspace]
+resolver = "2"
+members = [
+    ".",
+    "xtask",
+]
+
+[package]
+name = "aima"
+version = "0.1.0"
+edition = "2021"
+authors = ["AIMA Independent Architecture Team"]
+description = "ABANTO Independent Memory Architecture (AIMA) — Standalone Memory Engine Project"
+license = "Apache-2.0"
+readme = "README.md"
+
+[dependencies]
+
+[lib]
+name = "aima"
+path = "src/lib.rs"
+crate-type = ["rlib", "staticlib", "cdylib"]
+
+[[bench]]
+name = "aima_benchmarks"
+harness = false

@@ -1,0 +1,1277 @@
+{
+  "embedded_file_count": 211,
+  "files": {
+    ".cargo/config.toml": {
+      "category": "kernel_workspace",
+      "mode": "0o644",
+      "sha256": "6c7af272e40f7ac0aa1975ce64b156f67cf6a6ebc4f647db2d6954ae17795398",
+      "size": 277
+    },
+    "AIMA-1.0.0-RC1/ABANTO_K_CORE_ENGINEERING_PRINCIPLES.md": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "b05698267a2ace23fa28777c6f4c0cf9a191a5ed1f8f3b1064c6f5cbcaef5fd6",
+      "size": 16582
+    },
+    "AIMA-1.0.0-RC1/AIMA_1.0.0_RC1_RELEASE_CHECKLIST.md": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "7303801c694e15e76c4e8fa43be648c893f635141e9ae8add88e94ea27108e9d",
+      "size": 1742
+    },
+    "AIMA-1.0.0-RC1/AIMA_API_ABI_COMPATIBILITY.md": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "c4e1a5d47d9e242a05c9af9f718b24a10102be9dc5bfe6a3e8f7fd02aad23f18",
+      "size": 1096
+    },
+    "AIMA-1.0.0-RC1/AIMA_BUILD_AND_VERIFICATION_GUIDE.md": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "613e4f5938b42ad47f0d7a2077a84824f84cd7c8e600f9d0b8974ee92d78d701",
+      "size": 499
+    },
+    "AIMA-1.0.0-RC1/AIMA_CONCURRENCY_AND_SMP_AUDIT.md": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "2a4c6815e1ec8a9f1d2f415ee860bd08e708dc0f57d146f6c191435348778220",
+      "size": 6663
+    },
+    "AIMA-1.0.0-RC1/AIMA_C_ABI_VERIFICATION.md": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "637be602bac8126e9f5349c521451baf03528acf781d05ea6fb7b1d188ae63a1",
+      "size": 2277
+    },
+    "AIMA-1.0.0-RC1/AIMA_F01_F06_REGRESSION_EVIDENCE.md": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "f8aa46415f647798ea4a9fdf5f04d03ca55f02f403e8ddd32fd588abc03a993c",
+      "size": 3151
+    },
+    "AIMA-1.0.0-RC1/AIMA_HIGH_FINDINGS_REMEDIATION.md": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "25013976571a89eba896a128cb091e970377e96ec352f68b57fd4976e57aa4d1",
+      "size": 3007
+    },
+    "AIMA-1.0.0-RC1/AIMA_INDEPENDENT_FINAL_ENGINEERING_AUDIT.md": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "ce6f294474f8cec2b173901887b1d0e7916243ec4e0eb9b92ce27619623b82d9",
+      "size": 24622
+    },
+    "AIMA-1.0.0-RC1/AIMA_KNOWN_LIMITATIONS.md": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "ab2bf549d398c938a02a82e12797263c2491eee7b49f6d50e04f5a3f7aeda71e",
+      "size": 1279
+    },
+    "AIMA-1.0.0-RC1/AIMA_NUMA_RECLAMATION_VERIFICATION.md": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "e97855099bfe081287dfbab4297648e5c258c93e40738dfc79f95c83e91fa918",
+      "size": 1255
+    },
+    "AIMA-1.0.0-RC1/AIMA_PERFORMANCE_EVIDENCE_REPORT.md": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "ee276757ef66fa84cf8665243864847bc9a5ce307a10c29bff773d3c085e4d86",
+      "size": 6859
+    },
+    "AIMA-1.0.0-RC1/AIMA_PHYSICAL_CANARY_VERIFICATION.md": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "ae42926870bdb7ad577953eb32ac47758e93e9f671b85332f37e6c8f6670deec",
+      "size": 1410
+    },
+    "AIMA-1.0.0-RC1/AIMA_POST_REMEDIATION_INDEPENDENT_AUDIT.md": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "60a44e301477cd4fe9ba1c0d5b745b97484e7e578827d2e13d1688a94304b8a5",
+      "size": 4484
+    },
+    "AIMA-1.0.0-RC1/AIMA_REMAINING_RISKS_AND_UNVERIFIED_FEATURES.md": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "94926239116972151f6a622758866547171fcaa3f6c31b58f0dd9a2c6d554437",
+      "size": 1775
+    },
+    "AIMA-1.0.0-RC1/AIMA_SECURITY_AND_MEMORY_SAFETY_AUDIT.md": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "6139bf3816425f1f4bced70e454bbe69c57f9d1e7b22f9b255c4d3941ec06594",
+      "size": 7086
+    },
+    "AIMA-1.0.0-RC1/AIMA_SMP_SCALABILITY_VERIFICATION.md": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "11455c5717faa822c81bea0b57e66070d8f741c8f2e23f98166dd88c3c00601b",
+      "size": 1346
+    },
+    "AIMA-1.0.0-RC1/AIMA_UNVERIFIED_FEATURES.md": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "678de4ace0b5809be7e57ddfeb6b2553a7dcf37f93228aa66f4180108f109dbb",
+      "size": 5840
+    },
+    "AIMA-1.0.0-RC1/AIMA_VMM_TRANSACTIONAL_COW_VERIFICATION.md": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "a062eb772012bb245dc30daa1f7437abdd1486434825d255e0ef01575da84d4b",
+      "size": 2206
+    },
+    "AIMA-1.0.0-RC1/BUILD_AND_VERIFICATION_REPORT.md": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "9089db6616c74c688eff34f5fa31789506688b1609d1406c46f52939ffbc5c6d",
+      "size": 2831
+    },
+    "AIMA-1.0.0-RC1/CMakeLists.txt": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "401389fa9315802e0ea35c022c9c337f0e840532794d64130b1035ca8fa4ab7f",
+      "size": 1618
+    },
+    "AIMA-1.0.0-RC1/Cargo.toml": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "73b698e3b374fece239be326be274d4348b0d033eb0f3f0fefe5876833dd0b48",
+      "size": 469
+    },
+    "AIMA-1.0.0-RC1/DEVELOPMENT_ROADMAP.md": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "73332d2aa87e35c85c695dc351e3f51ccc7e8c940eebfda12af4b5705fbc47b4",
+      "size": 1225
+    },
+    "AIMA-1.0.0-RC1/ENGINE_INTERFACE_CONTRACTS.md": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "837414f37f7976a4dea9f624f7ae88af197c5c561fd011d121928d9d71e29360",
+      "size": 531
+    },
+    "AIMA-1.0.0-RC1/FINAL_AUDIT_REPORT.md": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "794aca942de792eb79de67f6a1c3c86eb286a3c9207b5b5c2038e792e3b54e08",
+      "size": 2443
+    },
+    "AIMA-1.0.0-RC1/INTEGRATION_POLICY.md": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "2d700a7b868cfa42070d18fc9e507603966dfd061fb8495c2e7236824db74a2b",
+      "size": 1187
+    },
+    "AIMA-1.0.0-RC1/MANIFEST.sha256": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "ef121801cf70a1d799831a1db440ae665e2bf4f03d8834563127af353c28041d",
+      "size": 10244
+    },
+    "AIMA-1.0.0-RC1/Makefile": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "71b121342c319e819385d5a9bf1a2c341708f2970134f83c286a869617749cf1",
+      "size": 2847
+    },
+    "AIMA-1.0.0-RC1/ORIGINALITY_AND_PROVENANCE_AUDIT.md": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "f3799ce4c3f448882137acafe0965f4cb6f80261b457a20c637476453d69608e",
+      "size": 9638
+    },
+    "AIMA-1.0.0-RC1/PHASE_B_DESIGN_AUDIT.md": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "d7a5a10179a1e7961ff9328987685770f1518282858df329169689ff959336c7",
+      "size": 3372
+    },
+    "AIMA-1.0.0-RC1/PROJECT_ARCHITECTURE.md": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "611f64fb3176ceaeda69655d984dab4ef63280eec58ea176b705ff073e26600c",
+      "size": 1373
+    },
+    "AIMA-1.0.0-RC1/RELEASE_NOTES_1.0.0_RC1.md": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "0123cdab78f436561672700f99e163aa2fb35fa6b49c45f6ee1e145f76cac390",
+      "size": 2646
+    },
+    "AIMA-1.0.0-RC1/STRICT_INDEPENDENCE_DIRECTIVE.md": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "de989ac4d611867ede362a4deb0f0e20c3c5e5abbba159a43204d05ed391582f",
+      "size": 2047
+    },
+    "AIMA-1.0.0-RC1/TESTING_AND_ACCEPTANCE_POLICY.md": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "6ae78c120a0048fe00abf73ba91d404795cc544b9258229f6161e962efab8e68",
+      "size": 371
+    },
+    "AIMA-1.0.0-RC1/include/aima/afpm.h": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "09c41bc2498f647091a9463d56b5efe0550d3c5c1a48187a6dfa1738fcb3a665",
+      "size": 2041
+    },
+    "AIMA-1.0.0-RC1/include/aima/aima.h": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "5b17d061bb813c2e3fe720ed4734d7e2ac5704631d96aa0c988302e05285d639",
+      "size": 1904
+    },
+    "AIMA-1.0.0-RC1/include/aima/anme.h": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "7136dcd9fbcdac985d00c288d75764814e852f914fa9f602812fd375565e3465",
+      "size": 1553
+    },
+    "AIMA-1.0.0-RC1/include/aima/aome.h": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "4fc152f686799ff567bf5f76bc0275ff56e0dd26884f71c2a3a6bcb76d983c52",
+      "size": 1501
+    },
+    "AIMA-1.0.0-RC1/include/aima/hal.h": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "5cf242ae689356d8f452e699b96cc8fa27ebf84c1599ca9c0b49d0b72fbf5c12",
+      "size": 1067
+    },
+    "AIMA-1.0.0-RC1/include/aima/mon.h": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "08faade1f181cef275263a6c6a0f0fcc6b2d1c96d802866449542cec32398590",
+      "size": 975
+    },
+    "AIMA-1.0.0-RC1/include/aima/smm.h": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "2fe05be4f3d8a66dbf18c014ab1a774aabd7b4b3ce2b2f2ce4196f6dab8f24a6",
+      "size": 585
+    },
+    "AIMA-1.0.0-RC1/include/aima/smp.h": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "78c5fdedfb86e98d95b707bd65beaa60c06397c3866da54da3822f57eaa6c925",
+      "size": 593
+    },
+    "AIMA-1.0.0-RC1/include/aima/vmm.h": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "d5c1e427879ff661759dccfce4d4db8598c8a88ba44c960d2b8840bbf1179c51",
+      "size": 1176
+    },
+    "AIMA-1.0.0-RC1/src/README.md": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "829d723338ec855f31dea04901b1e7b5942d04eadfa39220ba6ae722d3cdc041",
+      "size": 589
+    },
+    "AIMA-1.0.0-RC1/src/afpm/bitmatrix.rs": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "81e28faf7624eac4905addb98f921e6986a8b8b2f930d6699149cbc70618c321",
+      "size": 16636
+    },
+    "AIMA-1.0.0-RC1/src/afpm/discovery.rs": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "11ef130767210afaa636965c5c3cc024d52dd19ca5d88d02ae5b6a8c4b05ff9e",
+      "size": 7117
+    },
+    "AIMA-1.0.0-RC1/src/afpm/entry.rs": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "0f6e478e375c9e3605cebd0ccb637ba7e827928482e8b36830f357763792fb37",
+      "size": 4768
+    },
+    "AIMA-1.0.0-RC1/src/afpm/mod.rs": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "776c5f19c188e9c57920746527316dda383c936d70a56769f2ff0ada7b71f83b",
+      "size": 34963
+    },
+    "AIMA-1.0.0-RC1/src/anme/mod.rs": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "8fbaefcb0d9901bf8bfa57175428c6e25e2699089a4d23cbb7c7855653a9cf7c",
+      "size": 14588
+    },
+    "AIMA-1.0.0-RC1/src/aome/mod.rs": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "3b50e77a12e6f2eb5e097d851ec8b1ae9ff6e342fce1e026178568c8a5afda47",
+      "size": 76354
+    },
+    "AIMA-1.0.0-RC1/src/aome/size_class.rs": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "05305ee3117d4746bd0838df66ff2b7b2a2d76b6bbb3ef379b0f07ae2c1145ed",
+      "size": 4306
+    },
+    "AIMA-1.0.0-RC1/src/common/mod.rs": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "6ea8c44fc18168ab3f8f5b53b68aa3fc586d0e556d53851546fdab22f8d90d25",
+      "size": 7053
+    },
+    "AIMA-1.0.0-RC1/src/error.rs": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "a11d6f67dd9ba02485b9570b0add96017f0205a154bf140628956dfab05235ee",
+      "size": 2724
+    },
+    "AIMA-1.0.0-RC1/src/ffi.rs": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "5a0c861ab0c9656422cc45c464b90058389eddfc73ea43af64c1d0b42a7989e4",
+      "size": 49093
+    },
+    "AIMA-1.0.0-RC1/src/hal/mod.rs": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "bcf85e884c878409e0623e94c5a08797d42d97abc2b5efdaab9393dfb9c141c9",
+      "size": 13781
+    },
+    "AIMA-1.0.0-RC1/src/lib.rs": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "e2488f05b2422175c47a3f0e6c4e052f3d2a8e1a9ba440b1f16523b83172a377",
+      "size": 10321
+    },
+    "AIMA-1.0.0-RC1/src/mon/mod.rs": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "dbe2083d2b591209e065a1419f65ed09869b6906267873ec493c0718cf824257",
+      "size": 8740
+    },
+    "AIMA-1.0.0-RC1/src/smm/mod.rs": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "af34f3b6901b211b8c62186ce76fd0587c8eb5a23124c2f6518bcf78b328a5b5",
+      "size": 5150
+    },
+    "AIMA-1.0.0-RC1/src/smp/mod.rs": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "0925a64c875fc1ccb67016ce560f2139cdfde688df33815412e92196c425c13c",
+      "size": 8826
+    },
+    "AIMA-1.0.0-RC1/src/vmm/mod.rs": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "018e2b9f5bc35e3630c33edcd273ca241758873cb358841ba1b2ecef445ad3a4",
+      "size": 24755
+    },
+    "AIMA-1.0.0-RC1/src/vmm/x86_64_paging.rs": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "330dd1fe55c25836962cef4e046604b5e805cea1445cfc6ed82a32b61074df2e",
+      "size": 15526
+    },
+    "AIMA-1.0.0-RC1/tests/README.md": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "f39409a9b3d1dcaf68b57c265b839b07c8fee027428534b4bf3dd0399e8b9081",
+      "size": 587
+    },
+    "AIMA-1.0.0-RC1/tests/audit_verification_tests.rs": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "916cbba40a33a677ffce857f12aa826434ef700b28152cee8df269ece8fb5b67",
+      "size": 28318
+    },
+    "AIMA-1.0.0-RC1/tests/c_abi_interop_test.c": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "293cdaf40b350ec61274eaaa8f7ab63e9776e7a9419cf4980490511870293fbb",
+      "size": 7724
+    },
+    "AIMA-1.0.0-RC1/tests/integration_tests.rs": {
+      "category": "frozen_aima_rc1",
+      "mode": "0o644",
+      "sha256": "19fef3974aa4a9bc7b9120106a7b340e276479faf562c739a26c381130f08f78",
+      "size": 18620
+    },
+    "AIMA_AUTOMATIC_NUMA_MANAGEMENT_REPORT.md": {
+      "category": "kernel_workspace",
+      "mode": "0o644",
+      "sha256": "72a1ac690f28acc389669844b23aeb7e35644510c2ed296243b444985bccd2e7",
+      "size": 5970
+    },
+    "Cargo.lock": {
+      "category": "kernel_workspace",
+      "mode": "0o644",
+      "sha256": "68d76898746289d6c04ce156e769503afbf616535a746427225cc1ea3f48fd59",
+      "size": 325
+    },
+    "Cargo.toml": {
+      "category": "kernel_workspace",
+      "mode": "0o644",
+      "sha256": "d0cb84d6f69ae912da959792a395ceb672597791809dd9c5708f217958d907c6",
+      "size": 194
+    },
+    "aima-external-build/.cargo/config.toml": {
+      "category": "aima_external_build",
+      "mode": "0o644",
+      "sha256": "9d0ffa9225d982384b4a22e48ddb652c6e1d44008e91a1dfa613d1786ce1cae2",
+      "size": 61
+    },
+    "aima-external-build/CMakeLists.txt": {
+      "category": "aima_external_build",
+      "mode": "0o644",
+      "sha256": "ed3718731d12a22cdc201f4b3aec0f6e65e12f9faa2091df9338dc807c39e25c",
+      "size": 1273
+    },
+    "aima-external-build/Cargo.lock": {
+      "category": "aima_external_build",
+      "mode": "0o644",
+      "sha256": "fd07efe47177ac2c665bbeeeb38b97efdf1df83be7bab3f542cd407c072f02bf",
+      "size": 148
+    },
+    "aima-external-build/Cargo.toml": {
+      "category": "aima_external_build",
+      "mode": "0o644",
+      "sha256": "5c12e4247bf75d015e70a65fa3a4a837d608f95eca1a9e882d78c16a8b32cd94",
+      "size": 503
+    },
+    "aima-external-build/Makefile": {
+      "category": "aima_external_build",
+      "mode": "0o644",
+      "sha256": "fd54b18eadf536af2edcf259946b2fdcf55c73968eeb5ba7a094c8a28e0137dd",
+      "size": 1966
+    },
+    "aima-external-build/README.md": {
+      "category": "aima_external_build",
+      "mode": "0o644",
+      "sha256": "86a25f3c1dd9c161571a5d2ac82babdf05e6145ef79de4e2f58c45b87b2603ae",
+      "size": 811
+    },
+    "aima-external-build/logs/01_rustup_install.log": {
+      "category": "aima_external_build",
+      "mode": "0o644",
+      "sha256": "6d9da83edfac14d80c11bc2df081c5911342c77135d8886842ca7341d0d9dab0",
+      "size": 1863
+    },
+    "aima-external-build/logs/02_apt_update.log": {
+      "category": "aima_external_build",
+      "mode": "0o644",
+      "sha256": "c2e34028459328afaf0de7eef60ce26bb81233d3aec8991cba63bbebb2710230",
+      "size": 526
+    },
+    "aima-external-build/logs/03_cmake_install.log": {
+      "category": "aima_external_build",
+      "mode": "0o644",
+      "sha256": "925d9dfcefde60beadc71e0382688d9bd44104161f909520df43e7837d1aa2da",
+      "size": 4246
+    },
+    "aima-external-build/logs/04_toolchain_versions.log": {
+      "category": "aima_external_build",
+      "mode": "0o644",
+      "sha256": "28f7dbe1ae72781f6cff1be1e20419dc83b66359c2c73f3fbe668bf1629352bf",
+      "size": 204
+    },
+    "aima-external-build/logs/05_cargo_build_release.log": {
+      "category": "aima_external_build",
+      "mode": "0o644",
+      "sha256": "a4c8ee0513ec6fd2dd944fc5420aab2463b7ce2c9fc9289928ba13620ec1f3e7",
+      "size": 121
+    },
+    "aima-external-build/logs/06_cargo_test.log": {
+      "category": "aima_external_build",
+      "mode": "0o644",
+      "sha256": "0fbfdd1f71566aaf3454ee33de88b98f2796f440737c2a7f3d3850ed6969bb15",
+      "size": 3385
+    },
+    "aima-external-build/logs/07_make_all.log": {
+      "category": "aima_external_build",
+      "mode": "0o644",
+      "sha256": "9b4a5fcda4e0bcfe13ed937b54e66474f4b973cee28ed4d73c7519e405fc35f4",
+      "size": 558
+    },
+    "aima-external-build/logs/08_nm_42_symbols.log": {
+      "category": "aima_external_build",
+      "mode": "0o644",
+      "sha256": "6134813c125fe9453e2378cd0656591955ec5a45073c7a64dbe4c58fc0685833",
+      "size": 1691
+    },
+    "aima-external-build/logs/09_frozen_integrity_check.log": {
+      "category": "aima_external_build",
+      "mode": "0o644",
+      "sha256": "d2f4da2f57bb09650244d7180f57a2b0b992176d051d6526399d9039c60838e3",
+      "size": 3857
+    },
+    "aima-kernel-adapter/Cargo.toml": {
+      "category": "kernel_workspace",
+      "mode": "0o644",
+      "sha256": "81d793f6f64ffe265337f44cd7f40b27891e908b5959a207e79b63fee7889943",
+      "size": 109
+    },
+    "aima-kernel-adapter/src/afpm_adapter.rs": {
+      "category": "kernel_workspace",
+      "mode": "0o644",
+      "sha256": "a0c5e6a1424290b94e57386a46dccb404f04283d2e5856d3206e28c3a0a1f671",
+      "size": 28211
+    },
+    "aima-kernel-adapter/src/anme_adapter.rs": {
+      "category": "kernel_workspace",
+      "mode": "0o644",
+      "sha256": "1cf5e9740d2fb7212c56d602bec9335dd533d1c8404966012c4907dc143a9c79",
+      "size": 29982
+    },
+    "aima-kernel-adapter/src/aome_adapter.rs": {
+      "category": "kernel_workspace",
+      "mode": "0o644",
+      "sha256": "a70fccf686b6a61e10c53f3759525143bb07f931d29257236db34ef832189256",
+      "size": 20754
+    },
+    "aima-kernel-adapter/src/error.rs": {
+      "category": "kernel_workspace",
+      "mode": "0o644",
+      "sha256": "3aa7d7e2004290efdec0c0d34557a0caff29e461cbc731333bbe00299a429cfc",
+      "size": 2601
+    },
+    "aima-kernel-adapter/src/hal_adapter.rs": {
+      "category": "kernel_workspace",
+      "mode": "0o644",
+      "sha256": "603f73563dee145102e44c80982fcdda0a20e29aa222560af81eed12211167eb",
+      "size": 5216
+    },
+    "aima-kernel-adapter/src/lib.rs": {
+      "category": "kernel_workspace",
+      "mode": "0o644",
+      "sha256": "6f0596f0ee50708d484c7c7b85d2b21d361a41a33b3ac490ff90b49dbf1c00a9",
+      "size": 26028
+    },
+    "aima-kernel-adapter/src/mon_adapter.rs": {
+      "category": "kernel_workspace",
+      "mode": "0o644",
+      "sha256": "f91564f65c6b85935574d9d8e7892e026361fdb1f23dda27b219b02aa0ca3409",
+      "size": 14066
+    },
+    "aima-kernel-adapter/src/smm_adapter.rs": {
+      "category": "kernel_workspace",
+      "mode": "0o644",
+      "sha256": "e2a5fbb8cb1476016ab6c3177df77b7c4115796da861b6064c4e36fa60b9dbe3",
+      "size": 4220
+    },
+    "aima-kernel-adapter/src/smp_adapter.rs": {
+      "category": "kernel_workspace",
+      "mode": "0o644",
+      "sha256": "e17d6e8f1ab83594c7029cfdfc81c71346e65f5f9374469c8e785c43e6ffb796",
+      "size": 10285
+    },
+    "aima-kernel-adapter/src/vmm_adapter.rs": {
+      "category": "kernel_workspace",
+      "mode": "0o644",
+      "sha256": "67bac0f6bc437b961ea615b6416c831412b3bcbb36f50e768e8d21916a938861",
+      "size": 4590
+    },
+    "boot/stage1.asm": {
+      "category": "kernel_workspace",
+      "mode": "0o644",
+      "sha256": "aa71d548c3aa7f4e283c8d79835dd2e8ee560d494b898df56d8d292fed52d03f",
+      "size": 3164
+    },
+    "boot/stage1.bin": {
+      "category": "kernel_workspace",
+      "mode": "0o644",
+      "sha256": "984993dec664ef8c84becb52fd6df960a2705d7bf20e3bb2e111d4caa851567e",
+      "size": 512
+    },
+    "boot/stage2.asm": {
+      "category": "kernel_workspace",
+      "mode": "0o644",
+      "sha256": "21f304f016bba760ea9d6f03ad037cc8bc8b3587bd55c6d24cdf15d8913bbd6c",
+      "size": 4312
+    },
+    "boot/stage2.bin": {
+      "category": "kernel_workspace",
+      "mode": "0o644",
+      "sha256": "8e48b32bf4c130e2c289e73218a671c3444b9cf943fee48487b4a7bde36d8d70",
+      "size": 512
+    },
+    "continuity/AI_HANDOVER.md": {
+      "category": "continuity",
+      "mode": "0o644",
+      "sha256": "48a3d59c40b31e6881d8b1555e99a0c7604374f19c20d680a71c3a48a7a3ef36",
+      "size": 2040
+    },
+    "continuity/APIC_ARCHITECTURE.md": {
+      "category": "continuity",
+      "mode": "0o644",
+      "sha256": "bec622797c93816851c91f93cf1824134ad43bfe28eef2f7cd8e8202cb04d7c1",
+      "size": 2428
+    },
+    "continuity/APIC_VERIFICATION.md": {
+      "category": "continuity",
+      "mode": "0o644",
+      "sha256": "9d69443e2df9ec6664c4f54e8e5cc9a8d2ba27bf8892e862fac25942bc6d01ef",
+      "size": 1563
+    },
+    "continuity/APM_IMPLEMENTATION_REPORT.md": {
+      "category": "continuity",
+      "mode": "0o644",
+      "sha256": "2b86371dfb87f272def26704d1767bc2d676135b6228ea419a059dc67b1cc912",
+      "size": 360
+    },
+    "continuity/ARCHITECTURE_DECISIONS.md": {
+      "category": "continuity",
+      "mode": "0o644",
+      "sha256": "fbcd79a7ffdb387f6b20d9bea1236400b85a773120d867b82702b097b738a456",
+      "size": 2567
+    },
+    "continuity/CHANGELOG.md": {
+      "category": "continuity",
+      "mode": "0o644",
+      "sha256": "d40cb64c35d11b7f76d6ee72fc5d4e3e6cf8ed553964638e9400f930db2631df",
+      "size": 2929
+    },
+    "continuity/DASHBOARD_NAVIGATION.md": {
+      "category": "continuity",
+      "mode": "0o644",
+      "sha256": "59997734a30bf3bb9fdd53e34cf124837cce47d38c05bf073840301846929f69",
+      "size": 2053
+    },
+    "continuity/FILE_MANIFEST.json": {
+      "category": "continuity",
+      "mode": "0o644",
+      "sha256": "2e50d88ef9604fd2655be167e87d3f66744c2f9af1097768ab43fe091d837f26",
+      "size": 13767
+    },
+    "continuity/FINAL_MASTER_INSTRUCTION.md": {
+      "category": "continuity",
+      "mode": "0o644",
+      "sha256": "f6f670c5b57f17676c0d41478a9eecbf66c723202c6e3e1db1e0bcb4e0e83f91",
+      "size": 2077
+    },
+    "continuity/FUTURE_PROOF_DIRECTIVE.md": {
+      "category": "continuity",
+      "mode": "0o644",
+      "sha256": "e51b5c4471f282e081028d68da21342bd048cdf4063d25b6ef397ac98f724779",
+      "size": 1406
+    },
+    "continuity/IPC_ARCHITECTURE.md": {
+      "category": "continuity",
+      "mode": "0o644",
+      "sha256": "78119a7fce611b972445bba698622f2efec835e3cb9c0bb566e00dc17bca6bd5",
+      "size": 747
+    },
+    "continuity/IPC_VERIFICATION.md": {
+      "category": "continuity",
+      "mode": "0o644",
+      "sha256": "3ddc4837e67c82454114f4742fa71f370188cff3e827492d016d5bc2e92bc965",
+      "size": 436
+    },
+    "continuity/KNOWN_ISSUES.md": {
+      "category": "continuity",
+      "mode": "0o644",
+      "sha256": "eb65329ba5a066da457cf1faa8ac3f77ab55c4247331de60721b8e68321db734",
+      "size": 1230
+    },
+    "continuity/MASTER_DIRECTIVE.md": {
+      "category": "continuity",
+      "mode": "0o644",
+      "sha256": "8134ede41ad1bceac4184d3c1ef804e4781ba2f4ee55c723e0a8fb41b8d844a8",
+      "size": 872
+    },
+    "continuity/NUMA_ARCHITECTURE.md": {
+      "category": "continuity",
+      "mode": "0o644",
+      "sha256": "034dfbf465574d2a8f7e3ba66c8652cb4333aacf68f99d25a98e98cd22b60f11",
+      "size": 2402
+    },
+    "continuity/NUMA_VERIFICATION.md": {
+      "category": "continuity",
+      "mode": "0o644",
+      "sha256": "a52926f078f48962e5bc618f20f0b0ce0c0866e4e9c8243aaea106af61db6a06",
+      "size": 1315
+    },
+    "continuity/PROJECT_STATE.md": {
+      "category": "continuity",
+      "mode": "0o644",
+      "sha256": "5217b7f90321275ce1ed741f339395a2db113a00169f7eea7aa82450af1da477",
+      "size": 1940
+    },
+    "continuity/PROJECT_STATUS.md": {
+      "category": "continuity",
+      "mode": "0o644",
+      "sha256": "ccdc4e1f8230992b16be50c45ba53039dc6eace83962115fac4137b69acc03c4",
+      "size": 2745
+    },
+    "continuity/RECOVERY_LOG.md": {
+      "category": "continuity",
+      "mode": "0o644",
+      "sha256": "43d01aa8f8688fb94e9671f20628089f736520b9d3cff3602b2dc6756fdf8b80",
+      "size": 1560
+    },
+    "continuity/SMP_ARCHITECTURE.md": {
+      "category": "continuity",
+      "mode": "0o644",
+      "sha256": "8fd359d9f5fc30033cc8946038332db5fe85e5c2c274eb88fcff69bf6a12e991",
+      "size": 2807
+    },
+    "continuity/SMP_VERIFICATION.md": {
+      "category": "continuity",
+      "mode": "0o644",
+      "sha256": "74a38975907880789cd681b526ec6041b380b8562f32c6bca6801aecbdb37c4c",
+      "size": 1518
+    },
+    "continuity/SMP_VERIFICATION_REPORT.md": {
+      "category": "continuity",
+      "mode": "0o644",
+      "sha256": "c6213c2046b8380ac62ff48455d7ce2db705515eef72bd20c10e8d5050c378e4",
+      "size": 842
+    },
+    "continuity/TASK10_NEXUS_SCHEDULER_REPORT.md": {
+      "category": "continuity",
+      "mode": "0o644",
+      "sha256": "1026118f83e0bcd68bd3560a6b67d1e522d11c71282610a846e849e32a4dc888",
+      "size": 1789
+    },
+    "continuity/TASK_QUEUE.md": {
+      "category": "continuity",
+      "mode": "0o644",
+      "sha256": "d1f4d09ac66e1cc0f09a5c50def7db50a4922d4eaaf5838035aa861f4db5dbec",
+      "size": 1409
+    },
+    "continuity/VALIDATION_REPORT.md": {
+      "category": "continuity",
+      "mode": "0o644",
+      "sha256": "5ed2cae7b15d4dfc43a72f77345ef44bf4f7fff064b9feff82fc1b3fa4938257",
+      "size": 11996
+    },
+    "dashboard/index.html": {
+      "category": "dashboard",
+      "mode": "0o644",
+      "sha256": "45c57ff4b84d582243dff1e5ae9ffe14c7ed1ef3c1156ebba5851dc4dc538559",
+      "size": 120606
+    },
+    "dashboard/pages.json": {
+      "category": "dashboard",
+      "mode": "0o644",
+      "sha256": "b1070c9e2e5f40997d887e61fef55e51d4505278e5ca45eb0a29fec176e1b880",
+      "size": 115827
+    },
+    "docs/ABANTO_KERNEL_BACKUP_AND_RECOVERY.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "d2cf4b140d474e82cd7e00dacc88b90f8c6fa867c388bfc904d60e3f713d03e8",
+      "size": 658
+    },
+    "docs/ABANTO_KERNEL_BUILD_INSTRUCTIONS.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "faf1c262ed04fa957a6763e61d71a842232ed9c222b4e0c92466f3aa5bff1454",
+      "size": 578
+    },
+    "docs/ABANTO_KERNEL_RELEASE_LIMITATIONS.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "266b9de16fb9272a7aebdcec450c26a1b678741df1fb1656c0c2698723d281ba",
+      "size": 643
+    },
+    "docs/ABANTO_KERNEL_RELEASE_MANIFEST.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "b1b06e251931fc2d3728c64fd06d5c1adefa032c5d126163a6d5e3f29f35a72d",
+      "size": 679
+    },
+    "docs/ABANTO_KERNEL_SPECIFICATION.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "57629557035df61710317aeb426c862ad7df5f0572677ad28fa6a7d5dcf7a1c4",
+      "size": 300
+    },
+    "docs/ABANTO_KERNEL_STABLE_RELEASE.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "7f9debdc1ad2b8d11d9da9ab72df09a9b866280c64e43275f39b2b2d7b2a8fac",
+      "size": 1190
+    },
+    "docs/AEP_FORMAT_SPECIFICATION.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "90c8164e85dd963fec7a052f71a47bf6dc0a0001501e9f7490edb3cb2d8bd048",
+      "size": 582
+    },
+    "docs/AFS_V24_ZERO_MODIFICATION_REPORT.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "f95100f3177fac662aa52d9b8c2d87d5236f37e7d388b2981141651787171d76",
+      "size": 290
+    },
+    "docs/AI_HANDOVER.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "48a3d59c40b31e6881d8b1555e99a0c7604374f19c20d680a71c3a48a7a3ef36",
+      "size": 2040
+    },
+    "docs/APIC_ARCHITECTURE.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "bec622797c93816851c91f93cf1824134ad43bfe28eef2f7cd8e8202cb04d7c1",
+      "size": 2428
+    },
+    "docs/APIC_VERIFICATION.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "9d69443e2df9ec6664c4f54e8e5cc9a8d2ba27bf8892e862fac25942bc6d01ef",
+      "size": 1563
+    },
+    "docs/APM_IMPLEMENTATION_REPORT.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "2b86371dfb87f272def26704d1767bc2d676135b6228ea419a059dc67b1cc912",
+      "size": 360
+    },
+    "docs/ARCHITECTURE_DECISIONS.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "fbcd79a7ffdb387f6b20d9bea1236400b85a773120d867b82702b097b738a456",
+      "size": 2567
+    },
+    "docs/ARS_ARCHITECTURE.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "a1cb54297d83e0a90ba8e1033ee569ffffca86fbaacb7c0299fb98f0c9ab36c8",
+      "size": 154
+    },
+    "docs/ASE_FORMAT_SPECIFICATION.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "bbcc357c1748645565014c9fd3d322533b2fae088a36f63e4a489dd3ba058481",
+      "size": 647
+    },
+    "docs/BIOS_BOOT_REPORT.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "5ed2cae7b15d4dfc43a72f77345ef44bf4f7fff064b9feff82fc1b3fa4938257",
+      "size": 11996
+    },
+    "docs/BOOT_ARCHITECTURE.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "a9f5705e9732a3273fcc44635b6d79eacd6093eccccd74d4b645dec51613aaf1",
+      "size": 227
+    },
+    "docs/BUILD_REPORT.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "5ed2cae7b15d4dfc43a72f77345ef44bf4f7fff064b9feff82fc1b3fa4938257",
+      "size": 11996
+    },
+    "docs/CHANGELOG.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "d40cb64c35d11b7f76d6ee72fc5d4e3e6cf8ed553964638e9400f930db2631df",
+      "size": 2929
+    },
+    "docs/DASHBOARD_NAVIGATION.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "59997734a30bf3bb9fdd53e34cf124837cce47d38c05bf073840301846929f69",
+      "size": 2053
+    },
+    "docs/DEVELOPMENT_ROADMAP.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "d9b179fa9bd74958e895e38cd776309dc7ca9600d9c741915d2445f93f8ca537",
+      "size": 1269
+    },
+    "docs/DRIVER_COMPATIBILITY_MATRIX.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "4b93f9b4e88194fbb80863b57f182bd95259a5c1b6d865272c1f64dde1bc9442",
+      "size": 1026
+    },
+    "docs/DRIVER_FRAMEWORK_ARCHITECTURE.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "09a641300c824f313baf911bdfc1adc8e9a71576ea4c77d3ef291314b9530ad1",
+      "size": 1740
+    },
+    "docs/DRIVER_IMPLEMENTATION_LIMITATIONS.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "371abe15cad0ee9084387cc4d01dd8f6cd99f43a5fb1ae5091881e645f4e71de",
+      "size": 841
+    },
+    "docs/DRIVER_PERFORMANCE_BASELINE.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "22650663c5f0e6cf047b44dc3b78ee35a454eafdcd27c488fcacc598fe1f2312",
+      "size": 702
+    },
+    "docs/DRIVER_SECURITY_AND_FAILURE_TESTS.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "eaae81c9801ab27d962ee9b8f771da3e658469885fcc60da09ba3fd1fbebd5ac",
+      "size": 954
+    },
+    "docs/FINAL_GENERATOR_VERIFICATION.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "c1ac4e9b15e5a77c854a91d4d70487dfa2b4c91bee187022d242c19e2d8ca56b",
+      "size": 4645
+    },
+    "docs/FINAL_MASTER_INSTRUCTION.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "f6f670c5b57f17676c0d41478a9eecbf66c723202c6e3e1db1e0bcb4e0e83f91",
+      "size": 2077
+    },
+    "docs/FUTURE_PROOF_DIRECTIVE.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "e51b5c4471f282e081028d68da21342bd048cdf4063d25b6ef397ac98f724779",
+      "size": 1406
+    },
+    "docs/HARDWARE_COMPATIBILITY.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "f9dbd5ffa400243599a3c9a1673003bd682ad7a31e648455ee1b45729ff1e877",
+      "size": 210
+    },
+    "docs/IPC_ARCHITECTURE.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "78119a7fce611b972445bba698622f2efec835e3cb9c0bb566e00dc17bca6bd5",
+      "size": 747
+    },
+    "docs/IPC_VERIFICATION.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "3ddc4837e67c82454114f4742fa71f370188cff3e827492d016d5bc2e92bc965",
+      "size": 436
+    },
+    "docs/KNOWN_ISSUES.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "eb65329ba5a066da457cf1faa8ac3f77ab55c4247331de60721b8e68321db734",
+      "size": 1230
+    },
+    "docs/MASTER_DIRECTIVE.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "8134ede41ad1bceac4184d3c1ef804e4781ba2f4ee55c723e0a8fb41b8d844a8",
+      "size": 872
+    },
+    "docs/MSI_MSIX_INTERRUPT_REPORT.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "7d200f3a6cf75c1ebb40da78a021074fe6d7d0616ab996a7d57f4b178f584044",
+      "size": 939
+    },
+    "docs/NUMA_ARCHITECTURE.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "034dfbf465574d2a8f7e3ba66c8652cb4333aacf68f99d25a98e98cd22b60f11",
+      "size": 2402
+    },
+    "docs/NUMA_VERIFICATION.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "a52926f078f48962e5bc618f20f0b0ce0c0866e4e9c8243aaea106af61db6a06",
+      "size": 1315
+    },
+    "docs/PCI_PCIE_ENUMERATION_REPORT.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "8adad851a1df59ac6b52549d8995d2b973174486fc1b60aa2a59927eadbecd98",
+      "size": 1188
+    },
+    "docs/PERFORMANCE_BENCHMARKS.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "5ed2cae7b15d4dfc43a72f77345ef44bf4f7fff064b9feff82fc1b3fa4938257",
+      "size": 11996
+    },
+    "docs/PROJECT_ARCHITECTURE.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "4431fc2efba536bde333c478a141aeb079337f4f4146a770912f3f7fdac30023",
+      "size": 764
+    },
+    "docs/PROJECT_STATE.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "5217b7f90321275ce1ed741f339395a2db113a00169f7eea7aa82450af1da477",
+      "size": 1940
+    },
+    "docs/PROJECT_STATUS.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "ccdc4e1f8230992b16be50c45ba53039dc6eace83962115fac4137b69acc03c4",
+      "size": 2745
+    },
+    "docs/RECOVERY_LOG.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "43d01aa8f8688fb94e9671f20628089f736520b9d3cff3602b2dc6756fdf8b80",
+      "size": 1560
+    },
+    "docs/SECURA_SECURITY.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "c34d691262e09d05686c44c43fb1ec7929fdaac88ccd8cd21c0853dcd4a7822e",
+      "size": 131
+    },
+    "docs/SMP_ARCHITECTURE.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "8fd359d9f5fc30033cc8946038332db5fe85e5c2c274eb88fcff69bf6a12e991",
+      "size": 2807
+    },
+    "docs/SMP_VERIFICATION.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "74a38975907880789cd681b526ec6041b380b8562f32c6bca6801aecbdb37c4c",
+      "size": 1518
+    },
+    "docs/SMP_VERIFICATION_REPORT.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "c6213c2046b8380ac62ff48455d7ce2db705515eef72bd20c10e8d5050c378e4",
+      "size": 842
+    },
+    "docs/TASK10_NEXUS_SCHEDULER_REPORT.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "1026118f83e0bcd68bd3560a6b67d1e522d11c71282610a846e849e32a4dc888",
+      "size": 1789
+    },
+    "docs/TASK21_FRESH_IMAGE_BOOT_VALIDATION.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "4cc28425995f6669cb6d040eec68218a0430a9d82d85e1a95813ca87f61cf52f",
+      "size": 5058
+    },
+    "docs/TASK22_LONG_RUN_STABILITY.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "cc0a02cfb1fb3ab5a21ac42d7c82b0fb25e482bf814e1490b799255860183fe4",
+      "size": 1627
+    },
+    "docs/TASK22_MEMORY_STRESS_REPORT.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "d6e546eb4ad0b36f7fe04b3288e4b925a240a262b1d239da4d1976d51ba6133e",
+      "size": 3185
+    },
+    "docs/TASK22_PERFORMANCE_BASELINE.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "64461fe40768123cf8641079944a504ef80a15dfd393a560b3d2e31e19570efe",
+      "size": 1641
+    },
+    "docs/TASK24_DMA_AND_INTERRUPT_RELIABILITY.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "af51f8d9605cd4f7f99121a04d0b805e692aa5033925b6c5f03bb0ec94e4b6d2",
+      "size": 689
+    },
+    "docs/TASK24_DRIVER_RUNTIME_VERIFICATION.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "1cddcd7de718db3751d1043a7820948e8a72d355dce95d308117334500f4c6ae",
+      "size": 1502
+    },
+    "docs/TASK24_DRIVER_SECURITY_AUDIT.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "060874bf41df791700d6a709e418f53ae3af721e913aedfaaa252d198ef70769",
+      "size": 807
+    },
+    "docs/TASK24_FINAL_VERIFICATION_MATRIX.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "2037cc6c7b46b54d9c3eeb0cfabc133928e3d3165bc2047d1f5e536acd3bfb70",
+      "size": 893
+    },
+    "docs/TASK24_GENERATOR_SYNCHRONIZATION.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "a3961c2c177c0cf908af959471519d574c1c27b30c3a8be5750af2290a7b88ad",
+      "size": 1287
+    },
+    "docs/TASK24_VIRTIO_DEVICE_TEST_RESULTS.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "937d0ab130a7a2f9b9808e4a4a88536331fe132278ea41df462cc7ccdd58faf9",
+      "size": 737
+    },
+    "docs/TASK25_AIMA_INTEGRATION_AUDIT.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "4c88f58e8e06154ef5966690c388506bebf7b918cc25900a510bdeb2e4982ba9",
+      "size": 1105
+    },
+    "docs/TASK25_BOOT_AND_PLATFORM_MATRIX.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "fb80ca64551771ab9ae8140b5d8c10571714ceb3fd2c0a982990fee4ca298052",
+      "size": 913
+    },
+    "docs/TASK25_DRIVER_AND_VIRTIO_READINESS.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "41cf8eadf87bfd7a15bd4f679db7fc1b9ab49d9f0085c1994d8c919c4a396c1b",
+      "size": 966
+    },
+    "docs/TASK25_FINAL_RELEASE_READINESS.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "9fea426c80145504df96bf2b5f1cc3597efe1340f03afe915b814fb145494de8",
+      "size": 1925
+    },
+    "docs/TASK25_FINAL_TEST_EVIDENCE.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "26927bb94fdcc53edd2da84596afe8d1ada64b641588436e2731a4165522e3e1",
+      "size": 791
+    },
+    "docs/TASK25_GENERATOR_REPRODUCIBILITY.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "ac376f7c3559a5d65aa5af7bf9f51a3e1866fa1deb7131063c3c875c3ef976df",
+      "size": 678
+    },
+    "docs/TASK25_KNOWN_LIMITATIONS.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "ab7a07bb2791919148f01e6737c5c70c519242ba2aa8d9eeb6cb1e2d3588654a",
+      "size": 826
+    },
+    "docs/TASK27_BUILD_AND_QEMU_VERIFICATION.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "982b3b56553888b35d6b225df970c179470f76d4e2f3554922829fb4995e0a18",
+      "size": 1299
+    },
+    "docs/TASK27_CLEAN_REGENERATION_TEST.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "980d24406cb2a4f3e2ae7e2e0a73e35cc7fa1d84816c3df6fec15277c1e4b600",
+      "size": 1155
+    },
+    "docs/TASK27_EMBEDDED_FILE_MANIFEST.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "a9ce75e858a5fca80b65839c0c719f1c87fbaedce3d830334b6f41dbcce06b0f",
+      "size": 1723
+    },
+    "docs/TASK27_GENERATOR_INTEGRITY.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "f29f5f70ac04d518b3ae5d61c21a9fb682ea0bcbd9fa937fcfaa46cf27c69dc9",
+      "size": 1150
+    },
+    "docs/TASK27_SINGLE_FILE_GENERATOR.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "54bb6cceea18abe0f441b70d98619b94ef41dc2bf68ddf302499cc0b9839cf4e",
+      "size": 2057
+    },
+    "docs/TASK_QUEUE.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "d1f4d09ac66e1cc0f09a5c50def7db50a4922d4eaaf5838035aa861f4db5dbec",
+      "size": 1409
+    },
+    "docs/TEST_MATRIX.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "5217b7f90321275ce1ed741f339395a2db113a00169f7eea7aa82450af1da477",
+      "size": 1940
+    },
+    "docs/UEFI_STATUS.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "0269ebcecc0582953a4f2ad3128795776c30c7890d3620ad4b19dfc76ac8d260",
+      "size": 88
+    },
+    "docs/VALIDATION_REPORT.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "5ed2cae7b15d4dfc43a72f77345ef44bf4f7fff064b9feff82fc1b3fa4938257",
+      "size": 11996
+    },
+    "docs/VIRTIO_BLOCK_DRIVER_REPORT.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "6839067afff8b0cc998fb89ffd9287f73c9c0d9dc58e957e6866f785e376a930",
+      "size": 769
+    },
+    "docs/VIRTIO_CORE_IMPLEMENTATION.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "b064ea3bf9cefc011405b0a5e0164fc1ab20304cbec2e63bae2a1b6f1c2a3f9d",
+      "size": 873
+    },
+    "docs/VIRTIO_GPU_DRIVER_REPORT.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "d0b1e4ba0a886a1a8e93b4afecf82107a14be546e9c7781a24a253b775e67f8c",
+      "size": 860
+    },
+    "docs/VIRTIO_NET_DRIVER_REPORT.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "94f0aab9bf3a484a5bae45c3790fce59073573a82b9b971eae992995632e2c2d",
+      "size": 753
+    },
+    "docs/VMM_ARCHITECTURE.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "3d184ae877e4695dde547e9eb35dc383e77b9d65d8a0a77145907ce28a6ce2fc",
+      "size": 675
+    },
+    "docs/WORK_LOG.md": {
+      "category": "docs",
+      "mode": "0o644",
+      "sha256": "6555ab46cacc68e9dbec15fb50b674e3befc0f9ba462d25ecc5e13dbdf7686ea",
+      "size": 566
+    },
+    "kernel/Cargo.toml": {
+      "category": "kernel_workspace",
+      "mode": "0o644",
+      "sha256": "372ba5419e43506665087b79c0edac52944ef36e4c121c0c6d4cc75354f18a33",
+      "size": 142
+    },
+    "kernel/linker.ld": {
+      "category": "kernel_workspace",
+      "mode": "0o644",
+      "sha256": "04c510727145805d743c3d58e542b7d3b0f970a28858e4b16b4fce2f7cb63569",
+      "size": 2299
+    },
+    "kernel/src/main.rs": {
+      "category": "kernel_workspace",
+      "mode": "0o644",
+      "sha256": "f577eef4aa2bdd802841bdf0e5c9cc1b4cfb7a3dbc5557f82e6dc311e9209705",
+      "size": 467919
+    },
+    "xtask/Cargo.toml": {
+      "category": "kernel_workspace",
+      "mode": "0o644",
+      "sha256": "0c93069f83e75e5d04b959e98f7a9dce3f8cbc03f5f30b1fb3315142e1943308",
+      "size": 76
+    },
+    "xtask/src/main.rs": {
+      "category": "kernel_workspace",
+      "mode": "0o644",
+      "sha256": "f6afd95475506a3d2b9ade40d6b23853da989b485d945a820400cd86fb20edd4",
+      "size": 24980
+    }
+  },
+  "frozen_aima_rc1_count": 65,
+  "generated_at_utc": "2026-12-13T10:04:16.490329+00:00",
+  "generator": "v3.22.0-stable-release-freeze_ef11a4f8.py",
+  "generator_sha256": "ef11a4f84a2c480fdb6d2b9bc42d426be3fea33079c8ecc1781b64e821b40583",
+  "generator_version": "3.22.0-stable-release-freeze",
+  "workspace_name": "v3.22.0-stable-release-freeze"
+}

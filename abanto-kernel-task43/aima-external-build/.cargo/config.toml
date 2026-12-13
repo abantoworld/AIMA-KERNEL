@@ -1,0 +1,3 @@
+[build]
+rustflags = ["-D", "warnings"]
+target-dir = "target"

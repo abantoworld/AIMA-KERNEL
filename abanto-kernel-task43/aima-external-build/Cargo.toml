@@ -1,0 +1,22 @@
+[package]
+name = "aima"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Out-of-tree non-destructive Cargo wrapper for frozen AIMA 1.0.0-RC1"
+readme = "README.md"
+
+[dependencies]
+
+[lib]
+name = "aima"
+path = "../AIMA-1.0.0-RC1/src/lib.rs"
+crate-type = ["rlib", "staticlib", "cdylib"]
+
+[[test]]
+name = "integration_tests"
+path = "../AIMA-1.0.0-RC1/tests/integration_tests.rs"
+
+[[test]]
+name = "audit_verification_tests"
+path = "../AIMA-1.0.0-RC1/tests/audit_verification_tests.rs"
